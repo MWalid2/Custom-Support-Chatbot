@@ -1,0 +1,54 @@
+[tool.poetry]
+name = "Custom_Support_Chatbot"
+version = "0.1.0"
+description = "Data Science & GenAI project setup with Poetry"
+authors = ["MWalid2 <Walid.Maioute@emines.um6p.ma>"]
+readme = "README.md"
+
+[tool.poetry.dependencies]
+python = ">=3.9,<3.13"
+python-dotenv = "^1.1.1"
+# Core Data Science
+numpy = "^1.26"
+pandas = "^2.2"
+scikit-learn = "^1.5"
+matplotlib = "^3.9"
+seaborn = "^0.13"
+jupyter = "^1.0"
+ipykernel = "^6.29"
+
+# Deep Learning / GenAI
+torch = "^2.4"
+torchvision = "^0.19"
+torchaudio = "^2.4"
+transformers = "^4.44"
+sentence-transformers = "^2.2.2"
+datasets = "^3.0"
+sentencepiece = "^0.2"
+accelerate = "^0.34"
+
+# LLM / GenAI frameworks
+langchain = "^0.3"
+langchain-ollama = "^0.3.10"
+langchain-google-genai = "^2.1.12"
+langchain-mistralai = "^0.2.12"
+langchain-tavily = "^0.2.12"
+openai = "^1.44"
+langgraph = "^0.6.8"
+langchain-community = "^0.3"
+ddgs = "^9.6.0"
+langchain-anthropic = "^0.3"
+tavily-python = "^0.3"
+
+[tool.poetry.group.dev.dependencies]
+black = "^24.8"
+isort = "^5.13"
+ruff = "^0.6"
+mypy = "^1.11"
+pytest = "^8.3"
+pre-commit = "^4.0"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
+

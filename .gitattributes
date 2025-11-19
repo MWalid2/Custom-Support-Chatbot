@@ -1,0 +1,1 @@
+src/custom_support_chatbot/data/*.sqlite filter=lfs diff=lfs merge=lfs -text
